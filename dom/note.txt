@@ -1,0 +1,27 @@
+innerHtml
+style
+fontSize
+backgroundColor
+
+querySelector
+querySelectorAll
+getElementByTagName
+getElementById
+getElementByClassName
+
+classList
+classList.add
+classList.remove
+classList.toggle
+
+textContent
+
+attributes
+getAttribute
+setAttribute
+
+
+
+get -> car.color
+set -> car.color = "red"
+method -> car.drive()

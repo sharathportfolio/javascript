@@ -1,0 +1,26 @@
+optional chaining
+? -> if we have value it show or else undefined
+obj?.prop 
+onj?.[key]
+func?.()
+
+nullish Coalescing
+?? -> it will return side only if null or undefined
+const user = {
+  profile: null
+};
+
+const username = user?.profile?.name ?? "Anonymous";
+console.log(username); // "Anonymous"
+
+Numeric separators
+let nums = 1_000_000  
+
+Array.prototype.at()
+myArray = [1,2,3,4]
+myArray[0]
+myArray.at(0)
+
+str.replace()
+str.replaceAll(new RegExp("cat", "gi"), dog)
+
